@@ -9,7 +9,7 @@ Objetivos:
 - Estimar taxas de acerto e lucro;
 - Tirar dúvidas com um repositório especializado.
 
-==================
+
 Referências Usadas
 ==================
 
@@ -30,7 +30,7 @@ https://www.youtube.com/watch?v=DR0iMrYCKLk
 https://www.youtube.com/watch?v=n8gsmP_Hup0
 https://www.youtube.com/watch?v=UIWiDvUqW5I
 
-===================
+
 Prompts e Respostas
 ===================
 
@@ -265,7 +265,7 @@ Mandamentos da Disciplina Mestre
 
 Mensagem Final: A maestria no trading exige as "10.000 horas" de tela e dedicação. O mercado é um mestre severo que paga dividendos à paciência e cobra juros altíssimos da pressa. Mantenha o plano, confie na estatística e blinde o seu capital. A jornada é contínua.
 
-===================
+
 MINIGUIA DE ESTUDOS
 ===================
 
